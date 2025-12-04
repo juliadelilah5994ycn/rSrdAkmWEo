@@ -1,0 +1,11 @@
+```python
+import random
+
+def generate_random_list():
+    random_list = [random.randint(1, 100) for _ in range(random.randint(10, 20))]
+    return random_list
+
+if __name__ == "__main__":
+    random_numbers = generate_random_list()
+    print(random_numbers)
+```
